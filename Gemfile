@@ -23,7 +23,7 @@ gem "jbuilder"
 # gem "kredis"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
-gem "bcrypt", "~> 3.1.18" # 2024稳定版本
+gem "bcrypt", "~> 3.1.21" # 2024稳定版本
 
 # 分页功能
 gem "kaminari"
